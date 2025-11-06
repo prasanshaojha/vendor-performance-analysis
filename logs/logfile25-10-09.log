@@ -1,0 +1,70 @@
+2025-10-09 21:16:04,118 - ERROR - error occured: Expected string or URL object, got None
+2025-10-09 21:18:24,412 - ERROR - error occured: Expected string or URL object, got None
+2025-10-09 21:18:59,294 - INFO - time taken for Connecting Database : 0:00:00.001485 minutes
+2025-10-09 21:18:59,294 - INFO - Database is Connected Sucessfully
+2025-10-09 21:19:24,720 - INFO - time taken for Connecting Database : 0:00:00.001743 minutes
+2025-10-09 21:19:24,720 - INFO - Database is Connected Sucessfully
+2025-10-09 21:29:56,438 - INFO - csv found: begin_inventory.csv
+2025-10-09 21:29:56,438 - INFO - csv found: end_inventory.csv
+2025-10-09 21:29:56,438 - INFO - csv found: purchases.csv
+2025-10-09 21:29:56,438 - INFO - csv found: purchase_prices.csv
+2025-10-09 21:29:56,438 - INFO - csv found: sales.csv
+2025-10-09 21:29:56,438 - INFO - csv found: vendor_invoice.csv
+2025-10-09 21:32:32,895 - INFO - csv found: begin_inventory.csv , corresponding table name : begin_inventory
+2025-10-09 21:32:32,895 - INFO - csv found: end_inventory.csv , corresponding table name : end_inventory
+2025-10-09 21:32:32,895 - INFO - csv found: purchases.csv , corresponding table name : purchases
+2025-10-09 21:32:32,896 - INFO - csv found: purchase_prices.csv , corresponding table name : purchase_prices
+2025-10-09 21:32:32,896 - INFO - csv found: sales.csv , corresponding table name : sales
+2025-10-09 21:32:32,896 - INFO - csv found: vendor_invoice.csv , corresponding table name : vendor_invoice
+2025-10-09 21:49:26,786 - INFO - csv found: begin_inventory.csv
+2025-10-09 21:49:26,800 - INFO - table_name:begin_inventory with size:(206529, 9) ,PREVIEW  
+          InventoryId  Store          City  Brand                  Description   Size  onHand  Price   startDate
+0  1_HARDERSFIELD_58      1  HARDERSFIELD     58  Gekkeikan Black & Gold Sake  750mL       8  12.99  2024-01-01
+1  1_HARDERSFIELD_60      1  HARDERSFIELD     60       Canadian Club 1858 VAP  750mL       7  10.99  2024-01-01
+2  1_HARDERSFIELD_62      1  HARDERSFIELD     62     Herradura Silver Tequila  750mL       6  36.99  2024-01-01
+3  1_HARDERSFIELD_63      1  HARDERSFIELD     63   Herradura Reposado Tequila  750mL       3  38.99  2024-01-01
+4  1_HARDERSFIELD_72      1  HARDERSFIELD     72         No. 3 London Dry Gin  750mL       6  34.99  2024-01-01
+2025-10-09 21:49:27,266 - INFO - csv found: end_inventory.csv
+2025-10-09 21:49:27,276 - INFO - table_name:end_inventory with size:(224489, 9) ,PREVIEW  
+          InventoryId  Store          City  Brand                  Description   Size  onHand  Price     endDate
+0  1_HARDERSFIELD_58      1  HARDERSFIELD     58  Gekkeikan Black & Gold Sake  750mL      11  12.99  2024-12-31
+1  1_HARDERSFIELD_62      1  HARDERSFIELD     62     Herradura Silver Tequila  750mL       7  36.99  2024-12-31
+2  1_HARDERSFIELD_63      1  HARDERSFIELD     63   Herradura Reposado Tequila  750mL       7  38.99  2024-12-31
+3  1_HARDERSFIELD_72      1  HARDERSFIELD     72         No. 3 London Dry Gin  750mL       4  34.99  2024-12-31
+4  1_HARDERSFIELD_75      1  HARDERSFIELD     75    Three Olives Tomato Vodka  750mL       7  14.99  2024-12-31
+2025-10-09 21:49:34,675 - INFO - csv found: purchases.csv
+2025-10-09 21:49:34,689 - INFO - table_name:purchases with size:(2372474, 16) ,PREVIEW  
+            InventoryId  Store  Brand                   Description   Size  ...     PayDate PurchasePrice  Quantity Dollars Classification
+0    69_MOUNTMEND_8412     69   8412     Tequila Ocho Plata Fresno  750mL  ...  2024-02-16         35.71         6  214.26              1
+1     30_CULCHETH_5255     30   5255  TGI Fridays Ultimte Mudslide  1.75L  ...  2024-02-21          9.35         4   37.40              1
+2    34_PITMERDEN_5215     34   5215  TGI Fridays Long Island Iced  1.75L  ...  2024-02-21          9.41         5   47.05              1
+3  1_HARDERSFIELD_5255      1   5255  TGI Fridays Ultimte Mudslide  1.75L  ...  2024-02-21          9.35         6   56.10              1
+4    76_DONCASTER_2034     76   2034     Glendalough Double Barrel  750mL  ...  2024-02-16         21.32         5  106.60              1
+
+[5 rows x 16 columns]
+2025-10-09 21:49:34,804 - INFO - csv found: purchase_prices.csv
+2025-10-09 21:49:34,814 - INFO - table_name:purchase_prices with size:(12261, 9) ,PREVIEW  
+    Brand                  Description  Price   Size Volume  Classification  PurchasePrice  VendorNumber                   VendorName
+0     58  Gekkeikan Black & Gold Sake  12.99  750mL    750               1           9.28          8320  SHAW ROSS INT L IMP LTD    
+1     62     Herradura Silver Tequila  36.99  750mL    750               1          28.67          1128  BROWN-FORMAN CORP          
+2     63   Herradura Reposado Tequila  38.99  750mL    750               1          30.46          1128  BROWN-FORMAN CORP          
+3     72         No. 3 London Dry Gin  34.99  750mL    750               1          26.11          9165  ULTRA BEVERAGE COMPANY LLP 
+4     75    Three Olives Tomato Vodka  14.99  750mL    750               1          10.94          7245  PROXIMO SPIRITS INC.       
+2025-10-09 21:50:03,898 - INFO - csv found: sales.csv
+2025-10-09 21:50:03,911 - INFO - table_name:sales with size:(12825363, 14) ,PREVIEW  
+            InventoryId  Store  Brand                 Description        Size  ...  Volume  Classification  ExciseTax VendorNo                   VendorName
+0  1_HARDERSFIELD_1004      1   1004  Jim Beam w/2 Rocks Glasses       750mL  ...   750.0               1       0.79    12546  JIM BEAM BRANDS COMPANY    
+1  1_HARDERSFIELD_1004      1   1004  Jim Beam w/2 Rocks Glasses       750mL  ...   750.0               1       1.57    12546  JIM BEAM BRANDS COMPANY    
+2  1_HARDERSFIELD_1004      1   1004  Jim Beam w/2 Rocks Glasses       750mL  ...   750.0               1       0.79    12546  JIM BEAM BRANDS COMPANY    
+3  1_HARDERSFIELD_1004      1   1004  Jim Beam w/2 Rocks Glasses       750mL  ...   750.0               1       0.79    12546  JIM BEAM BRANDS COMPANY    
+4  1_HARDERSFIELD_1005      1   1005     Maker's Mark Combo Pack  375mL 2 Pk  ...   375.0               1       0.79    12546  JIM BEAM BRANDS COMPANY    
+
+[5 rows x 14 columns]
+2025-10-09 21:50:04,280 - INFO - csv found: vendor_invoice.csv
+2025-10-09 21:50:04,289 - INFO - table_name:vendor_invoice with size:(5543, 10) ,PREVIEW  
+    VendorNumber                   VendorName InvoiceDate  PONumber      PODate     PayDate  Quantity    Dollars  Freight Approval
+0           105  ALTAMAR BRANDS LLC           2024-01-04      8124  2023-12-21  2024-02-16         6     214.26     3.47      NaN
+1          4466  AMERICAN VINTAGE BEVERAGE    2024-01-07      8137  2023-12-22  2024-02-21        15     140.55     8.57      NaN
+2           388  ATLANTIC IMPORTING COMPANY   2024-01-09      8169  2023-12-24  2024-02-16         5     106.60     4.61      NaN
+3           480  BACARDI USA INC              2024-01-12      8106  2023-12-20  2024-02-05     10100  137483.78  2935.20      NaN
+4           516  BANFI PRODUCTS CORP          2024-01-07      8170  2023-12-24  2024-02-12      1935   15527.25   429.20      NaN

@@ -1,0 +1,727 @@
+2025-11-04 20:53:24,513 - INFO - time taken for Connecting Database : 0:00:00.002300 minutes
+2025-11-04 20:53:24,513 - INFO - Database is Connected Sucessfully
+2025-11-04 20:53:25,397 - INFO - vendornumber               int64
+vendorname                object
+brand                      int64
+description               object
+purchaseprice            float64
+actualprice              float64
+volume                    object
+totalpurchasequantity      int64
+totalpurchasedollars     float64
+totalsalesquantity       float64
+totalsalesdollars        float64
+totalsalesprice          float64
+totalexcisetax           float64
+freightcost              float64
+dtype: object
+2025-11-04 20:53:25,450 - INFO - vendornumber               0
+vendorname                 0
+brand                      0
+description                0
+purchaseprice              0
+actualprice                0
+volume                     0
+totalpurchasequantity      0
+totalpurchasedollars       0
+totalsalesquantity       178
+totalsalesdollars        178
+totalsalesprice          178
+totalexcisetax           178
+freightcost                0
+dtype: int64
+2025-11-04 20:53:25,509 - INFO - ['BROWN-FORMAN CORP          ' 'MARTIGNETTI COMPANIES'
+ 'PERNOD RICARD USA          ' 'DIAGEO NORTH AMERICA INC   '
+ 'BACARDI USA INC            ' 'JIM BEAM BRANDS COMPANY    '
+ 'MAJESTIC FINE WINES        ' 'ULTRA BEVERAGE COMPANY LLP '
+ 'STOLI GROUP,(USA) LLC      ' 'PROXIMO SPIRITS INC.       '
+ 'MOET HENNESSY USA INC      ' 'CAMPARI AMERICA            '
+ 'SAZERAC CO INC             ' 'CONSTELLATION BRANDS INC   '
+ 'M S WALKER INC             ' 'SAZERAC NORTH AMERICA INC. '
+ 'PALM BAY INTERNATIONAL INC ' 'REMY COINTREAU USA INC     '
+ 'SIDNEY FRANK IMPORTING CO  ' 'E & J GALLO WINERY         '
+ 'WILLIAM GRANT & SONS INC   ' 'HEAVEN HILL DISTILLERIES   '
+ 'DISARONNO INTERNATIONAL LLC' 'EDRINGTON AMERICAS         '
+ 'CASTLE BRANDS CORP.        ' 'SOUTHERN WINE & SPIRITS NE '
+ 'STE MICHELLE WINE ESTATES  ' 'TRINCHERO FAMILY ESTATES   '
+ 'MHW LTD                    ' 'WINE GROUP INC             '
+ 'PERFECTA WINES             ' 'LUXCO INC                  '
+ 'TREASURY WINE ESTATES      ' 'DIAGEO CHATEAU ESTATE WINES'
+ 'SHAW ROSS INT L IMP LTD    ' 'PINE STATE TRADING CO      '
+ 'PHILLIPS PRODUCTS CO.      ' 'CALEDONIA SPIRITS INC      '
+ 'STATE WINE & SPIRITS   ' 'KOBRAND CORPORATION        '
+ 'BANFI PRODUCTS CORP        ' 'VINEYARD BRANDS INC        '
+ 'DELICATO VINEYARDS INC     ' 'FABRIZIA SPIRITS LLC       '
+ 'DUGGANS DISTILLED PRODUCTS ' 'Serralles Usa LLC          '
+ 'SEA HAGG DISTILLERY LLC    ' 'OLE SMOKY DISTILLERY LLC   '
+ 'VRANKEN AMERICA            ' 'KLIN SPIRITS LLC           '
+ 'LAIRD & CO                 ' 'ADAMBA IMPORTS INTL INC    '
+ 'LATITUDE BEVERAGE COMPANY  ' 'FREDERICK WILDMAN & SONS   '
+ 'MCCORMICK DISTILLING CO    ' 'CHARLES JACQUIN ET CIE INC '
+ 'WESTERN SPIRITS BEVERAGE CO' 'MARSALLE COMPANY           '
+ 'AMERICAN VINTAGE BEVERAGE  ' 'MANGO BOTTLING INC         '
+ 'SWEET BABY VINEYARD        ' 'NICHE W & S                '
+ 'LABELLE VYDS AND WINERY    ' 'FLAG HILL WINERY & VINEYARD'
+ 'SMOKY QUARTZ DISTILLERY LLC' 'PREMIUM PORT WINES, INC.   '
+ 'Russian Standard Vodka     ' 'Dunn Wine Brokers          '
+ 'WEIN BAUER INC             ' 'BULLY BOY DISTILLERS       '
+ 'ATLANTIC IMPORTING COMPANY ' 'PREMIER DISTRIBUTORS       '
+ 'VINILANDIA USA             ' 'PARK STREET IMPORTS LLC    '
+ 'TAKARA SAKE USA INC        ' 'SEA BREEZE CELLARS LLC     '
+ 'STARK BREWING COMPANY      ' 'TY KU LLC                  ' 'PSP WINES '
+ 'TAMWORTH DISTILLING        ' 'ZORVINO VINEYARDS          '
+ 'SOUTHERN GLAZERS W&S OF NE ' 'HOOD RIVER DISTILLERS, Inc.'
+ 'CRUSH WINES                ' 'POVERTY LANE ORCHARDS      '
+ 'DJINN SPIRITS LLC          ' 'MOONLIGHT MEADERY          '
+ 'TALL SHIP DISTILLERY LLC   ' 'FORTUNE WINE BROKERS LLC   '
+ 'BLACK COVE BEVERAGES       ' 'VINEXTRA INC               '
+ 'SURVILLE ENTERPRISES CORP  ' 'JEWELL TOWNE VINEYARDS     '
+ 'SWEETWATER FARM         ' 'MARTIGNETTI COMPANIES '
+ 'ALTAMAR BRANDS LLC         ' 'CANDIA VINEYARDS           '
+ 'INCREDIBREW INC            ' 'ALISA CARR BEVERAGES           '
+ 'STELLAR IMPORTING CO LLC   ' 'FULCHINO VINEYARD INC      '
+ 'IRA GOLDMAN AND WILLIAMS, LLP          ' 'Circa Wines                '
+ 'VINEDREA WINES LLC         ' 'BLACK PRINCE DISTILLERY INC'
+ 'VINEYARD BRANDS LLC        ' 'THE IMPORTED GRAPE LLC     '
+ 'WALPOLE MTN VIEW WINERY    ' 'GILMANTON WINERY & VINEYARD'
+ 'HAUNTING WHISPER VYDS      ' 'STAR INDUSTRIES INC.       '
+ 'LOYAL DOG WINERY           ' 'R.P.IMPORTS INC            '
+ 'THE PIERPONT GROUP LLC     ' 'APPOLO VINEYARDS LLC       '
+ 'BLACK ROCK SPIRITS LLC     ' 'CENTEUR IMPORTS LLC        '
+ 'HIGHLAND WINE MERCHANTS LLC' 'AMERICAN SPIRITS EXCHANGE  '
+ 'UNCORKED       ' 'BRONCO WINE COMPANY        '
+ 'MILTONS DISTRIBUTING CO    ' 'TRUETT HURST               '
+ 'LAUREATE IMPORTS CO        ' 'FANTASY FINE WINES CORP    '
+ 'AAPER ALCOHOL & CHEMICAL CO' 'SILVER MOUNTAIN CIDERS     '
+ 'CAPSTONE INTERNATIONAL     ' 'FLAVOR ESSENCE INC         ']
+2025-11-04 20:53:29,955 - INFO - vendornumber             0
+vendorname               0
+brand                    0
+description              0
+purchaseprice            0
+actualprice              0
+volume                   0
+totalpurchasequantity    0
+totalpurchasedollars     0
+totalsalesquantity       0
+totalsalesdollars        0
+totalsalesprice          0
+totalexcisetax           0
+freightcost              0
+GrossProfit              0
+ProfitMargin             0
+dtype: int64
+2025-11-04 20:53:29,990 - INFO - ['BROWN-FORMAN CORP' 'MARTIGNETTI COMPANIES' 'PERNOD RICARD USA'
+ 'DIAGEO NORTH AMERICA INC' 'BACARDI USA INC' 'JIM BEAM BRANDS COMPANY'
+ 'MAJESTIC FINE WINES' 'ULTRA BEVERAGE COMPANY LLP'
+ 'STOLI GROUP,(USA) LLC' 'PROXIMO SPIRITS INC.' 'MOET HENNESSY USA INC'
+ 'CAMPARI AMERICA' 'SAZERAC CO INC' 'CONSTELLATION BRANDS INC'
+ 'M S WALKER INC' 'SAZERAC NORTH AMERICA INC.'
+ 'PALM BAY INTERNATIONAL INC' 'REMY COINTREAU USA INC'
+ 'SIDNEY FRANK IMPORTING CO' 'E & J GALLO WINERY'
+ 'WILLIAM GRANT & SONS INC' 'HEAVEN HILL DISTILLERIES'
+ 'DISARONNO INTERNATIONAL LLC' 'EDRINGTON AMERICAS' 'CASTLE BRANDS CORP.'
+ 'SOUTHERN WINE & SPIRITS NE' 'STE MICHELLE WINE ESTATES'
+ 'TRINCHERO FAMILY ESTATES' 'MHW LTD' 'WINE GROUP INC' 'PERFECTA WINES'
+ 'LUXCO INC' 'TREASURY WINE ESTATES' 'DIAGEO CHATEAU ESTATE WINES'
+ 'SHAW ROSS INT L IMP LTD' 'PINE STATE TRADING CO' 'PHILLIPS PRODUCTS CO.'
+ 'CALEDONIA SPIRITS INC' 'STATE WINE & SPIRITS' 'KOBRAND CORPORATION'
+ 'BANFI PRODUCTS CORP' 'VINEYARD BRANDS INC' 'DELICATO VINEYARDS INC'
+ 'FABRIZIA SPIRITS LLC' 'DUGGANS DISTILLED PRODUCTS' 'Serralles Usa LLC'
+ 'SEA HAGG DISTILLERY LLC' 'OLE SMOKY DISTILLERY LLC' 'VRANKEN AMERICA'
+ 'KLIN SPIRITS LLC' 'LAIRD & CO' 'ADAMBA IMPORTS INTL INC'
+ 'LATITUDE BEVERAGE COMPANY' 'FREDERICK WILDMAN & SONS'
+ 'MCCORMICK DISTILLING CO' 'CHARLES JACQUIN ET CIE INC'
+ 'WESTERN SPIRITS BEVERAGE CO' 'MARSALLE COMPANY'
+ 'AMERICAN VINTAGE BEVERAGE' 'MANGO BOTTLING INC' 'SWEET BABY VINEYARD'
+ 'NICHE W & S' 'LABELLE VYDS AND WINERY' 'FLAG HILL WINERY & VINEYARD'
+ 'SMOKY QUARTZ DISTILLERY LLC' 'PREMIUM PORT WINES, INC.'
+ 'Russian Standard Vodka' 'Dunn Wine Brokers' 'WEIN BAUER INC'
+ 'BULLY BOY DISTILLERS' 'ATLANTIC IMPORTING COMPANY'
+ 'PREMIER DISTRIBUTORS' 'VINILANDIA USA' 'PARK STREET IMPORTS LLC'
+ 'TAKARA SAKE USA INC' 'SEA BREEZE CELLARS LLC' 'STARK BREWING COMPANY'
+ 'TY KU LLC' 'PSP WINES' 'TAMWORTH DISTILLING' 'ZORVINO VINEYARDS'
+ 'SOUTHERN GLAZERS W&S OF NE' 'HOOD RIVER DISTILLERS, Inc.' 'CRUSH WINES'
+ 'POVERTY LANE ORCHARDS' 'DJINN SPIRITS LLC' 'MOONLIGHT MEADERY'
+ 'TALL SHIP DISTILLERY LLC' 'FORTUNE WINE BROKERS LLC'
+ 'BLACK COVE BEVERAGES' 'VINEXTRA INC' 'SURVILLE ENTERPRISES CORP'
+ 'JEWELL TOWNE VINEYARDS' 'SWEETWATER FARM' 'ALTAMAR BRANDS LLC'
+ 'CANDIA VINEYARDS' 'INCREDIBREW INC' 'ALISA CARR BEVERAGES'
+ 'STELLAR IMPORTING CO LLC' 'FULCHINO VINEYARD INC'
+ 'IRA GOLDMAN AND WILLIAMS, LLP' 'Circa Wines' 'VINEDREA WINES LLC'
+ 'BLACK PRINCE DISTILLERY INC' 'VINEYARD BRANDS LLC'
+ 'THE IMPORTED GRAPE LLC' 'WALPOLE MTN VIEW WINERY'
+ 'GILMANTON WINERY & VINEYARD' 'HAUNTING WHISPER VYDS'
+ 'STAR INDUSTRIES INC.' 'LOYAL DOG WINERY' 'R.P.IMPORTS INC'
+ 'THE PIERPONT GROUP LLC' 'APPOLO VINEYARDS LLC' 'BLACK ROCK SPIRITS LLC'
+ 'CENTEUR IMPORTS LLC' 'HIGHLAND WINE MERCHANTS LLC'
+ 'AMERICAN SPIRITS EXCHANGE' 'UNCORKED' 'BRONCO WINE COMPANY'
+ 'MILTONS DISTRIBUTING CO' 'TRUETT HURST' 'LAUREATE IMPORTS CO'
+ 'FANTASY FINE WINES CORP' 'AAPER ALCOHOL & CHEMICAL CO'
+ 'SILVER MOUNTAIN CIDERS' 'CAPSTONE INTERNATIONAL' 'FLAVOR ESSENCE INC']
+2025-11-04 20:53:34,796 - INFO - ['BROWN-FORMAN CORP' 'MARTIGNETTI COMPANIES' 'PERNOD RICARD USA'
+ 'DIAGEO NORTH AMERICA INC' 'BACARDI USA INC' 'JIM BEAM BRANDS COMPANY'
+ 'MAJESTIC FINE WINES' 'ULTRA BEVERAGE COMPANY LLP'
+ 'STOLI GROUP,(USA) LLC' 'PROXIMO SPIRITS INC.' 'MOET HENNESSY USA INC'
+ 'CAMPARI AMERICA' 'SAZERAC CO INC' 'CONSTELLATION BRANDS INC'
+ 'M S WALKER INC' 'SAZERAC NORTH AMERICA INC.'
+ 'PALM BAY INTERNATIONAL INC' 'REMY COINTREAU USA INC'
+ 'SIDNEY FRANK IMPORTING CO' 'E & J GALLO WINERY'
+ 'WILLIAM GRANT & SONS INC' 'HEAVEN HILL DISTILLERIES'
+ 'DISARONNO INTERNATIONAL LLC' 'EDRINGTON AMERICAS' 'CASTLE BRANDS CORP.'
+ 'SOUTHERN WINE & SPIRITS NE' 'STE MICHELLE WINE ESTATES'
+ 'TRINCHERO FAMILY ESTATES' 'MHW LTD' 'WINE GROUP INC' 'PERFECTA WINES'
+ 'LUXCO INC' 'TREASURY WINE ESTATES' 'DIAGEO CHATEAU ESTATE WINES'
+ 'SHAW ROSS INT L IMP LTD' 'PINE STATE TRADING CO' 'PHILLIPS PRODUCTS CO.'
+ 'CALEDONIA SPIRITS INC' 'STATE WINE & SPIRITS' 'KOBRAND CORPORATION'
+ 'BANFI PRODUCTS CORP' 'VINEYARD BRANDS INC' 'DELICATO VINEYARDS INC'
+ 'FABRIZIA SPIRITS LLC' 'DUGGANS DISTILLED PRODUCTS' 'Serralles Usa LLC'
+ 'SEA HAGG DISTILLERY LLC' 'OLE SMOKY DISTILLERY LLC' 'VRANKEN AMERICA'
+ 'KLIN SPIRITS LLC' 'LAIRD & CO' 'ADAMBA IMPORTS INTL INC'
+ 'LATITUDE BEVERAGE COMPANY' 'FREDERICK WILDMAN & SONS'
+ 'MCCORMICK DISTILLING CO' 'CHARLES JACQUIN ET CIE INC'
+ 'WESTERN SPIRITS BEVERAGE CO' 'MARSALLE COMPANY'
+ 'AMERICAN VINTAGE BEVERAGE' 'MANGO BOTTLING INC' 'SWEET BABY VINEYARD'
+ 'NICHE W & S' 'LABELLE VYDS AND WINERY' 'FLAG HILL WINERY & VINEYARD'
+ 'SMOKY QUARTZ DISTILLERY LLC' 'PREMIUM PORT WINES, INC.'
+ 'Russian Standard Vodka' 'Dunn Wine Brokers' 'WEIN BAUER INC'
+ 'BULLY BOY DISTILLERS' 'ATLANTIC IMPORTING COMPANY'
+ 'PREMIER DISTRIBUTORS' 'VINILANDIA USA' 'PARK STREET IMPORTS LLC'
+ 'TAKARA SAKE USA INC' 'SEA BREEZE CELLARS LLC' 'STARK BREWING COMPANY'
+ 'TY KU LLC' 'PSP WINES' 'TAMWORTH DISTILLING' 'ZORVINO VINEYARDS'
+ 'SOUTHERN GLAZERS W&S OF NE' 'HOOD RIVER DISTILLERS, Inc.' 'CRUSH WINES'
+ 'POVERTY LANE ORCHARDS' 'DJINN SPIRITS LLC' 'MOONLIGHT MEADERY'
+ 'TALL SHIP DISTILLERY LLC' 'FORTUNE WINE BROKERS LLC'
+ 'BLACK COVE BEVERAGES' 'VINEXTRA INC' 'SURVILLE ENTERPRISES CORP'
+ 'JEWELL TOWNE VINEYARDS' 'SWEETWATER FARM' 'ALTAMAR BRANDS LLC'
+ 'CANDIA VINEYARDS' 'INCREDIBREW INC' 'ALISA CARR BEVERAGES'
+ 'STELLAR IMPORTING CO LLC' 'FULCHINO VINEYARD INC'
+ 'IRA GOLDMAN AND WILLIAMS, LLP' 'Circa Wines' 'VINEDREA WINES LLC'
+ 'BLACK PRINCE DISTILLERY INC' 'VINEYARD BRANDS LLC'
+ 'THE IMPORTED GRAPE LLC' 'WALPOLE MTN VIEW WINERY'
+ 'GILMANTON WINERY & VINEYARD' 'HAUNTING WHISPER VYDS'
+ 'STAR INDUSTRIES INC.' 'LOYAL DOG WINERY' 'R.P.IMPORTS INC'
+ 'THE PIERPONT GROUP LLC' 'APPOLO VINEYARDS LLC' 'BLACK ROCK SPIRITS LLC'
+ 'CENTEUR IMPORTS LLC' 'HIGHLAND WINE MERCHANTS LLC'
+ 'AMERICAN SPIRITS EXCHANGE' 'UNCORKED' 'BRONCO WINE COMPANY'
+ 'MILTONS DISTRIBUTING CO' 'TRUETT HURST' 'LAUREATE IMPORTS CO'
+ 'FANTASY FINE WINES CORP' 'AAPER ALCOHOL & CHEMICAL CO'
+ 'SILVER MOUNTAIN CIDERS' 'CAPSTONE INTERNATIONAL' 'FLAVOR ESSENCE INC']
+2025-11-04 21:19:56,644 - INFO - time taken for Connecting Database : 0:00:00.000038 minutes
+2025-11-04 21:19:56,645 - INFO - Database is Connected Sucessfully
+2025-11-04 21:20:14,778 - INFO - time taken for Connecting Database : 0:00:00.000035 minutes
+2025-11-04 21:20:14,778 - INFO - Database is Connected Sucessfully
+2025-11-04 21:33:44,518 - INFO - time taken for Connecting Database : 0:00:00.000044 minutes
+2025-11-04 21:33:44,519 - INFO - Database is Connected Sucessfully
+2025-11-04 21:33:44,761 - INFO - vendornumber               int64
+vendorname                object
+brand                      int64
+description               object
+purchaseprice            float64
+actualprice              float64
+volume                    object
+totalpurchasequantity      int64
+totalpurchasedollars     float64
+totalsalesquantity       float64
+totalsalesdollars        float64
+totalsalesprice          float64
+totalexcisetax           float64
+freightcost              float64
+dtype: object
+2025-11-04 21:33:44,786 - INFO - vendornumber               0
+vendorname                 0
+brand                      0
+description                0
+purchaseprice              0
+actualprice                0
+volume                     0
+totalpurchasequantity      0
+totalpurchasedollars       0
+totalsalesquantity       178
+totalsalesdollars        178
+totalsalesprice          178
+totalexcisetax           178
+freightcost                0
+dtype: int64
+2025-11-04 21:33:44,816 - INFO - ['BROWN-FORMAN CORP          ' 'MARTIGNETTI COMPANIES'
+ 'PERNOD RICARD USA          ' 'DIAGEO NORTH AMERICA INC   '
+ 'BACARDI USA INC            ' 'JIM BEAM BRANDS COMPANY    '
+ 'MAJESTIC FINE WINES        ' 'ULTRA BEVERAGE COMPANY LLP '
+ 'STOLI GROUP,(USA) LLC      ' 'PROXIMO SPIRITS INC.       '
+ 'MOET HENNESSY USA INC      ' 'CAMPARI AMERICA            '
+ 'SAZERAC CO INC             ' 'CONSTELLATION BRANDS INC   '
+ 'M S WALKER INC             ' 'SAZERAC NORTH AMERICA INC. '
+ 'PALM BAY INTERNATIONAL INC ' 'REMY COINTREAU USA INC     '
+ 'SIDNEY FRANK IMPORTING CO  ' 'E & J GALLO WINERY         '
+ 'WILLIAM GRANT & SONS INC   ' 'HEAVEN HILL DISTILLERIES   '
+ 'DISARONNO INTERNATIONAL LLC' 'EDRINGTON AMERICAS         '
+ 'CASTLE BRANDS CORP.        ' 'SOUTHERN WINE & SPIRITS NE '
+ 'STE MICHELLE WINE ESTATES  ' 'TRINCHERO FAMILY ESTATES   '
+ 'MHW LTD                    ' 'WINE GROUP INC             '
+ 'PERFECTA WINES             ' 'LUXCO INC                  '
+ 'TREASURY WINE ESTATES      ' 'DIAGEO CHATEAU ESTATE WINES'
+ 'SHAW ROSS INT L IMP LTD    ' 'PINE STATE TRADING CO      '
+ 'PHILLIPS PRODUCTS CO.      ' 'CALEDONIA SPIRITS INC      '
+ 'STATE WINE & SPIRITS   ' 'KOBRAND CORPORATION        '
+ 'BANFI PRODUCTS CORP        ' 'VINEYARD BRANDS INC        '
+ 'DELICATO VINEYARDS INC     ' 'FABRIZIA SPIRITS LLC       '
+ 'DUGGANS DISTILLED PRODUCTS ' 'Serralles Usa LLC          '
+ 'SEA HAGG DISTILLERY LLC    ' 'OLE SMOKY DISTILLERY LLC   '
+ 'VRANKEN AMERICA            ' 'KLIN SPIRITS LLC           '
+ 'LAIRD & CO                 ' 'ADAMBA IMPORTS INTL INC    '
+ 'LATITUDE BEVERAGE COMPANY  ' 'FREDERICK WILDMAN & SONS   '
+ 'MCCORMICK DISTILLING CO    ' 'CHARLES JACQUIN ET CIE INC '
+ 'WESTERN SPIRITS BEVERAGE CO' 'MARSALLE COMPANY           '
+ 'AMERICAN VINTAGE BEVERAGE  ' 'MANGO BOTTLING INC         '
+ 'SWEET BABY VINEYARD        ' 'NICHE W & S                '
+ 'LABELLE VYDS AND WINERY    ' 'FLAG HILL WINERY & VINEYARD'
+ 'SMOKY QUARTZ DISTILLERY LLC' 'PREMIUM PORT WINES, INC.   '
+ 'Russian Standard Vodka     ' 'Dunn Wine Brokers          '
+ 'WEIN BAUER INC             ' 'BULLY BOY DISTILLERS       '
+ 'ATLANTIC IMPORTING COMPANY ' 'PREMIER DISTRIBUTORS       '
+ 'VINILANDIA USA             ' 'PARK STREET IMPORTS LLC    '
+ 'TAKARA SAKE USA INC        ' 'SEA BREEZE CELLARS LLC     '
+ 'STARK BREWING COMPANY      ' 'TY KU LLC                  ' 'PSP WINES '
+ 'TAMWORTH DISTILLING        ' 'ZORVINO VINEYARDS          '
+ 'SOUTHERN GLAZERS W&S OF NE ' 'HOOD RIVER DISTILLERS, Inc.'
+ 'CRUSH WINES                ' 'POVERTY LANE ORCHARDS      '
+ 'DJINN SPIRITS LLC          ' 'MOONLIGHT MEADERY          '
+ 'TALL SHIP DISTILLERY LLC   ' 'FORTUNE WINE BROKERS LLC   '
+ 'BLACK COVE BEVERAGES       ' 'VINEXTRA INC               '
+ 'SURVILLE ENTERPRISES CORP  ' 'JEWELL TOWNE VINEYARDS     '
+ 'SWEETWATER FARM         ' 'MARTIGNETTI COMPANIES '
+ 'ALTAMAR BRANDS LLC         ' 'CANDIA VINEYARDS           '
+ 'INCREDIBREW INC            ' 'ALISA CARR BEVERAGES           '
+ 'STELLAR IMPORTING CO LLC   ' 'FULCHINO VINEYARD INC      '
+ 'IRA GOLDMAN AND WILLIAMS, LLP          ' 'Circa Wines                '
+ 'VINEDREA WINES LLC         ' 'BLACK PRINCE DISTILLERY INC'
+ 'VINEYARD BRANDS LLC        ' 'THE IMPORTED GRAPE LLC     '
+ 'WALPOLE MTN VIEW WINERY    ' 'GILMANTON WINERY & VINEYARD'
+ 'HAUNTING WHISPER VYDS      ' 'STAR INDUSTRIES INC.       '
+ 'LOYAL DOG WINERY           ' 'R.P.IMPORTS INC            '
+ 'THE PIERPONT GROUP LLC     ' 'APPOLO VINEYARDS LLC       '
+ 'BLACK ROCK SPIRITS LLC     ' 'CENTEUR IMPORTS LLC        '
+ 'HIGHLAND WINE MERCHANTS LLC' 'AMERICAN SPIRITS EXCHANGE  '
+ 'UNCORKED       ' 'BRONCO WINE COMPANY        '
+ 'MILTONS DISTRIBUTING CO    ' 'TRUETT HURST               '
+ 'LAUREATE IMPORTS CO        ' 'FANTASY FINE WINES CORP    '
+ 'AAPER ALCOHOL & CHEMICAL CO' 'SILVER MOUNTAIN CIDERS     '
+ 'CAPSTONE INTERNATIONAL     ' 'FLAVOR ESSENCE INC         ']
+2025-11-04 21:34:06,540 - INFO - time taken for Connecting Database : 0:00:00.000038 minutes
+2025-11-04 21:34:06,540 - INFO - Database is Connected Sucessfully
+2025-11-04 21:34:06,758 - INFO - vendornumber               int64
+vendorname                object
+brand                      int64
+description               object
+purchaseprice            float64
+actualprice              float64
+volume                    object
+totalpurchasequantity      int64
+totalpurchasedollars     float64
+totalsalesquantity       float64
+totalsalesdollars        float64
+totalsalesprice          float64
+totalexcisetax           float64
+freightcost              float64
+dtype: object
+2025-11-04 21:34:06,783 - INFO - vendornumber               0
+vendorname                 0
+brand                      0
+description                0
+purchaseprice              0
+actualprice                0
+volume                     0
+totalpurchasequantity      0
+totalpurchasedollars       0
+totalsalesquantity       178
+totalsalesdollars        178
+totalsalesprice          178
+totalexcisetax           178
+freightcost                0
+dtype: int64
+2025-11-04 21:34:06,813 - INFO - ['BROWN-FORMAN CORP          ' 'MARTIGNETTI COMPANIES'
+ 'PERNOD RICARD USA          ' 'DIAGEO NORTH AMERICA INC   '
+ 'BACARDI USA INC            ' 'JIM BEAM BRANDS COMPANY    '
+ 'MAJESTIC FINE WINES        ' 'ULTRA BEVERAGE COMPANY LLP '
+ 'STOLI GROUP,(USA) LLC      ' 'PROXIMO SPIRITS INC.       '
+ 'MOET HENNESSY USA INC      ' 'CAMPARI AMERICA            '
+ 'SAZERAC CO INC             ' 'CONSTELLATION BRANDS INC   '
+ 'M S WALKER INC             ' 'SAZERAC NORTH AMERICA INC. '
+ 'PALM BAY INTERNATIONAL INC ' 'REMY COINTREAU USA INC     '
+ 'SIDNEY FRANK IMPORTING CO  ' 'E & J GALLO WINERY         '
+ 'WILLIAM GRANT & SONS INC   ' 'HEAVEN HILL DISTILLERIES   '
+ 'DISARONNO INTERNATIONAL LLC' 'EDRINGTON AMERICAS         '
+ 'CASTLE BRANDS CORP.        ' 'SOUTHERN WINE & SPIRITS NE '
+ 'STE MICHELLE WINE ESTATES  ' 'TRINCHERO FAMILY ESTATES   '
+ 'MHW LTD                    ' 'WINE GROUP INC             '
+ 'PERFECTA WINES             ' 'LUXCO INC                  '
+ 'TREASURY WINE ESTATES      ' 'DIAGEO CHATEAU ESTATE WINES'
+ 'SHAW ROSS INT L IMP LTD    ' 'PINE STATE TRADING CO      '
+ 'PHILLIPS PRODUCTS CO.      ' 'CALEDONIA SPIRITS INC      '
+ 'STATE WINE & SPIRITS   ' 'KOBRAND CORPORATION        '
+ 'BANFI PRODUCTS CORP        ' 'VINEYARD BRANDS INC        '
+ 'DELICATO VINEYARDS INC     ' 'FABRIZIA SPIRITS LLC       '
+ 'DUGGANS DISTILLED PRODUCTS ' 'Serralles Usa LLC          '
+ 'SEA HAGG DISTILLERY LLC    ' 'OLE SMOKY DISTILLERY LLC   '
+ 'VRANKEN AMERICA            ' 'KLIN SPIRITS LLC           '
+ 'LAIRD & CO                 ' 'ADAMBA IMPORTS INTL INC    '
+ 'LATITUDE BEVERAGE COMPANY  ' 'FREDERICK WILDMAN & SONS   '
+ 'MCCORMICK DISTILLING CO    ' 'CHARLES JACQUIN ET CIE INC '
+ 'WESTERN SPIRITS BEVERAGE CO' 'MARSALLE COMPANY           '
+ 'AMERICAN VINTAGE BEVERAGE  ' 'MANGO BOTTLING INC         '
+ 'SWEET BABY VINEYARD        ' 'NICHE W & S                '
+ 'LABELLE VYDS AND WINERY    ' 'FLAG HILL WINERY & VINEYARD'
+ 'SMOKY QUARTZ DISTILLERY LLC' 'PREMIUM PORT WINES, INC.   '
+ 'Russian Standard Vodka     ' 'Dunn Wine Brokers          '
+ 'WEIN BAUER INC             ' 'BULLY BOY DISTILLERS       '
+ 'ATLANTIC IMPORTING COMPANY ' 'PREMIER DISTRIBUTORS       '
+ 'VINILANDIA USA             ' 'PARK STREET IMPORTS LLC    '
+ 'TAKARA SAKE USA INC        ' 'SEA BREEZE CELLARS LLC     '
+ 'STARK BREWING COMPANY      ' 'TY KU LLC                  ' 'PSP WINES '
+ 'TAMWORTH DISTILLING        ' 'ZORVINO VINEYARDS          '
+ 'SOUTHERN GLAZERS W&S OF NE ' 'HOOD RIVER DISTILLERS, Inc.'
+ 'CRUSH WINES                ' 'POVERTY LANE ORCHARDS      '
+ 'DJINN SPIRITS LLC          ' 'MOONLIGHT MEADERY          '
+ 'TALL SHIP DISTILLERY LLC   ' 'FORTUNE WINE BROKERS LLC   '
+ 'BLACK COVE BEVERAGES       ' 'VINEXTRA INC               '
+ 'SURVILLE ENTERPRISES CORP  ' 'JEWELL TOWNE VINEYARDS     '
+ 'SWEETWATER FARM         ' 'MARTIGNETTI COMPANIES '
+ 'ALTAMAR BRANDS LLC         ' 'CANDIA VINEYARDS           '
+ 'INCREDIBREW INC            ' 'ALISA CARR BEVERAGES           '
+ 'STELLAR IMPORTING CO LLC   ' 'FULCHINO VINEYARD INC      '
+ 'IRA GOLDMAN AND WILLIAMS, LLP          ' 'Circa Wines                '
+ 'VINEDREA WINES LLC         ' 'BLACK PRINCE DISTILLERY INC'
+ 'VINEYARD BRANDS LLC        ' 'THE IMPORTED GRAPE LLC     '
+ 'WALPOLE MTN VIEW WINERY    ' 'GILMANTON WINERY & VINEYARD'
+ 'HAUNTING WHISPER VYDS      ' 'STAR INDUSTRIES INC.       '
+ 'LOYAL DOG WINERY           ' 'R.P.IMPORTS INC            '
+ 'THE PIERPONT GROUP LLC     ' 'APPOLO VINEYARDS LLC       '
+ 'BLACK ROCK SPIRITS LLC     ' 'CENTEUR IMPORTS LLC        '
+ 'HIGHLAND WINE MERCHANTS LLC' 'AMERICAN SPIRITS EXCHANGE  '
+ 'UNCORKED       ' 'BRONCO WINE COMPANY        '
+ 'MILTONS DISTRIBUTING CO    ' 'TRUETT HURST               '
+ 'LAUREATE IMPORTS CO        ' 'FANTASY FINE WINES CORP    '
+ 'AAPER ALCOHOL & CHEMICAL CO' 'SILVER MOUNTAIN CIDERS     '
+ 'CAPSTONE INTERNATIONAL     ' 'FLAVOR ESSENCE INC         ']
+2025-11-04 21:34:51,368 - INFO - time taken for Connecting Database : 0:00:00.000038 minutes
+2025-11-04 21:34:51,368 - INFO - Database is Connected Sucessfully
+2025-11-04 21:34:51,577 - INFO - vendornumber               int64
+vendorname                object
+brand                      int64
+description               object
+purchaseprice            float64
+actualprice              float64
+volume                    object
+totalpurchasequantity      int64
+totalpurchasedollars     float64
+totalsalesquantity       float64
+totalsalesdollars        float64
+totalsalesprice          float64
+totalexcisetax           float64
+freightcost              float64
+dtype: object
+2025-11-04 21:34:51,660 - INFO - vendornumber               0
+vendorname                 0
+brand                      0
+description                0
+purchaseprice              0
+actualprice                0
+volume                     0
+totalpurchasequantity      0
+totalpurchasedollars       0
+totalsalesquantity       178
+totalsalesdollars        178
+totalsalesprice          178
+totalexcisetax           178
+freightcost                0
+dtype: int64
+2025-11-04 21:34:51,696 - INFO - ['BROWN-FORMAN CORP          ' 'MARTIGNETTI COMPANIES'
+ 'PERNOD RICARD USA          ' 'DIAGEO NORTH AMERICA INC   '
+ 'BACARDI USA INC            ' 'JIM BEAM BRANDS COMPANY    '
+ 'MAJESTIC FINE WINES        ' 'ULTRA BEVERAGE COMPANY LLP '
+ 'STOLI GROUP,(USA) LLC      ' 'PROXIMO SPIRITS INC.       '
+ 'MOET HENNESSY USA INC      ' 'CAMPARI AMERICA            '
+ 'SAZERAC CO INC             ' 'CONSTELLATION BRANDS INC   '
+ 'M S WALKER INC             ' 'SAZERAC NORTH AMERICA INC. '
+ 'PALM BAY INTERNATIONAL INC ' 'REMY COINTREAU USA INC     '
+ 'SIDNEY FRANK IMPORTING CO  ' 'E & J GALLO WINERY         '
+ 'WILLIAM GRANT & SONS INC   ' 'HEAVEN HILL DISTILLERIES   '
+ 'DISARONNO INTERNATIONAL LLC' 'EDRINGTON AMERICAS         '
+ 'CASTLE BRANDS CORP.        ' 'SOUTHERN WINE & SPIRITS NE '
+ 'STE MICHELLE WINE ESTATES  ' 'TRINCHERO FAMILY ESTATES   '
+ 'MHW LTD                    ' 'WINE GROUP INC             '
+ 'PERFECTA WINES             ' 'LUXCO INC                  '
+ 'TREASURY WINE ESTATES      ' 'DIAGEO CHATEAU ESTATE WINES'
+ 'SHAW ROSS INT L IMP LTD    ' 'PINE STATE TRADING CO      '
+ 'PHILLIPS PRODUCTS CO.      ' 'CALEDONIA SPIRITS INC      '
+ 'STATE WINE & SPIRITS   ' 'KOBRAND CORPORATION        '
+ 'BANFI PRODUCTS CORP        ' 'VINEYARD BRANDS INC        '
+ 'DELICATO VINEYARDS INC     ' 'FABRIZIA SPIRITS LLC       '
+ 'DUGGANS DISTILLED PRODUCTS ' 'Serralles Usa LLC          '
+ 'SEA HAGG DISTILLERY LLC    ' 'OLE SMOKY DISTILLERY LLC   '
+ 'VRANKEN AMERICA            ' 'KLIN SPIRITS LLC           '
+ 'LAIRD & CO                 ' 'ADAMBA IMPORTS INTL INC    '
+ 'LATITUDE BEVERAGE COMPANY  ' 'FREDERICK WILDMAN & SONS   '
+ 'MCCORMICK DISTILLING CO    ' 'CHARLES JACQUIN ET CIE INC '
+ 'WESTERN SPIRITS BEVERAGE CO' 'MARSALLE COMPANY           '
+ 'AMERICAN VINTAGE BEVERAGE  ' 'MANGO BOTTLING INC         '
+ 'SWEET BABY VINEYARD        ' 'NICHE W & S                '
+ 'LABELLE VYDS AND WINERY    ' 'FLAG HILL WINERY & VINEYARD'
+ 'SMOKY QUARTZ DISTILLERY LLC' 'PREMIUM PORT WINES, INC.   '
+ 'Russian Standard Vodka     ' 'Dunn Wine Brokers          '
+ 'WEIN BAUER INC             ' 'BULLY BOY DISTILLERS       '
+ 'ATLANTIC IMPORTING COMPANY ' 'PREMIER DISTRIBUTORS       '
+ 'VINILANDIA USA             ' 'PARK STREET IMPORTS LLC    '
+ 'TAKARA SAKE USA INC        ' 'SEA BREEZE CELLARS LLC     '
+ 'STARK BREWING COMPANY      ' 'TY KU LLC                  ' 'PSP WINES '
+ 'TAMWORTH DISTILLING        ' 'ZORVINO VINEYARDS          '
+ 'SOUTHERN GLAZERS W&S OF NE ' 'HOOD RIVER DISTILLERS, Inc.'
+ 'CRUSH WINES                ' 'POVERTY LANE ORCHARDS      '
+ 'DJINN SPIRITS LLC          ' 'MOONLIGHT MEADERY          '
+ 'TALL SHIP DISTILLERY LLC   ' 'FORTUNE WINE BROKERS LLC   '
+ 'BLACK COVE BEVERAGES       ' 'VINEXTRA INC               '
+ 'SURVILLE ENTERPRISES CORP  ' 'JEWELL TOWNE VINEYARDS     '
+ 'SWEETWATER FARM         ' 'MARTIGNETTI COMPANIES '
+ 'ALTAMAR BRANDS LLC         ' 'CANDIA VINEYARDS           '
+ 'INCREDIBREW INC            ' 'ALISA CARR BEVERAGES           '
+ 'STELLAR IMPORTING CO LLC   ' 'FULCHINO VINEYARD INC      '
+ 'IRA GOLDMAN AND WILLIAMS, LLP          ' 'Circa Wines                '
+ 'VINEDREA WINES LLC         ' 'BLACK PRINCE DISTILLERY INC'
+ 'VINEYARD BRANDS LLC        ' 'THE IMPORTED GRAPE LLC     '
+ 'WALPOLE MTN VIEW WINERY    ' 'GILMANTON WINERY & VINEYARD'
+ 'HAUNTING WHISPER VYDS      ' 'STAR INDUSTRIES INC.       '
+ 'LOYAL DOG WINERY           ' 'R.P.IMPORTS INC            '
+ 'THE PIERPONT GROUP LLC     ' 'APPOLO VINEYARDS LLC       '
+ 'BLACK ROCK SPIRITS LLC     ' 'CENTEUR IMPORTS LLC        '
+ 'HIGHLAND WINE MERCHANTS LLC' 'AMERICAN SPIRITS EXCHANGE  '
+ 'UNCORKED       ' 'BRONCO WINE COMPANY        '
+ 'MILTONS DISTRIBUTING CO    ' 'TRUETT HURST               '
+ 'LAUREATE IMPORTS CO        ' 'FANTASY FINE WINES CORP    '
+ 'AAPER ALCOHOL & CHEMICAL CO' 'SILVER MOUNTAIN CIDERS     '
+ 'CAPSTONE INTERNATIONAL     ' 'FLAVOR ESSENCE INC         ']
+2025-11-04 21:34:57,126 - INFO - time taken for Connecting Database : 0:00:00.000037 minutes
+2025-11-04 21:34:57,127 - INFO - Database is Connected Sucessfully
+2025-11-04 21:34:57,484 - INFO - vendornumber               int64
+vendorname                object
+brand                      int64
+description               object
+purchaseprice            float64
+actualprice              float64
+volume                    object
+totalpurchasequantity      int64
+totalpurchasedollars     float64
+totalsalesquantity       float64
+totalsalesdollars        float64
+totalsalesprice          float64
+totalexcisetax           float64
+freightcost              float64
+dtype: object
+2025-11-04 21:34:57,585 - INFO - vendornumber               0
+vendorname                 0
+brand                      0
+description                0
+purchaseprice              0
+actualprice                0
+volume                     0
+totalpurchasequantity      0
+totalpurchasedollars       0
+totalsalesquantity       178
+totalsalesdollars        178
+totalsalesprice          178
+totalexcisetax           178
+freightcost                0
+dtype: int64
+2025-11-04 21:34:57,622 - INFO - ['BROWN-FORMAN CORP          ' 'MARTIGNETTI COMPANIES'
+ 'PERNOD RICARD USA          ' 'DIAGEO NORTH AMERICA INC   '
+ 'BACARDI USA INC            ' 'JIM BEAM BRANDS COMPANY    '
+ 'MAJESTIC FINE WINES        ' 'ULTRA BEVERAGE COMPANY LLP '
+ 'STOLI GROUP,(USA) LLC      ' 'PROXIMO SPIRITS INC.       '
+ 'MOET HENNESSY USA INC      ' 'CAMPARI AMERICA            '
+ 'SAZERAC CO INC             ' 'CONSTELLATION BRANDS INC   '
+ 'M S WALKER INC             ' 'SAZERAC NORTH AMERICA INC. '
+ 'PALM BAY INTERNATIONAL INC ' 'REMY COINTREAU USA INC     '
+ 'SIDNEY FRANK IMPORTING CO  ' 'E & J GALLO WINERY         '
+ 'WILLIAM GRANT & SONS INC   ' 'HEAVEN HILL DISTILLERIES   '
+ 'DISARONNO INTERNATIONAL LLC' 'EDRINGTON AMERICAS         '
+ 'CASTLE BRANDS CORP.        ' 'SOUTHERN WINE & SPIRITS NE '
+ 'STE MICHELLE WINE ESTATES  ' 'TRINCHERO FAMILY ESTATES   '
+ 'MHW LTD                    ' 'WINE GROUP INC             '
+ 'PERFECTA WINES             ' 'LUXCO INC                  '
+ 'TREASURY WINE ESTATES      ' 'DIAGEO CHATEAU ESTATE WINES'
+ 'SHAW ROSS INT L IMP LTD    ' 'PINE STATE TRADING CO      '
+ 'PHILLIPS PRODUCTS CO.      ' 'CALEDONIA SPIRITS INC      '
+ 'STATE WINE & SPIRITS   ' 'KOBRAND CORPORATION        '
+ 'BANFI PRODUCTS CORP        ' 'VINEYARD BRANDS INC        '
+ 'DELICATO VINEYARDS INC     ' 'FABRIZIA SPIRITS LLC       '
+ 'DUGGANS DISTILLED PRODUCTS ' 'Serralles Usa LLC          '
+ 'SEA HAGG DISTILLERY LLC    ' 'OLE SMOKY DISTILLERY LLC   '
+ 'VRANKEN AMERICA            ' 'KLIN SPIRITS LLC           '
+ 'LAIRD & CO                 ' 'ADAMBA IMPORTS INTL INC    '
+ 'LATITUDE BEVERAGE COMPANY  ' 'FREDERICK WILDMAN & SONS   '
+ 'MCCORMICK DISTILLING CO    ' 'CHARLES JACQUIN ET CIE INC '
+ 'WESTERN SPIRITS BEVERAGE CO' 'MARSALLE COMPANY           '
+ 'AMERICAN VINTAGE BEVERAGE  ' 'MANGO BOTTLING INC         '
+ 'SWEET BABY VINEYARD        ' 'NICHE W & S                '
+ 'LABELLE VYDS AND WINERY    ' 'FLAG HILL WINERY & VINEYARD'
+ 'SMOKY QUARTZ DISTILLERY LLC' 'PREMIUM PORT WINES, INC.   '
+ 'Russian Standard Vodka     ' 'Dunn Wine Brokers          '
+ 'WEIN BAUER INC             ' 'BULLY BOY DISTILLERS       '
+ 'ATLANTIC IMPORTING COMPANY ' 'PREMIER DISTRIBUTORS       '
+ 'VINILANDIA USA             ' 'PARK STREET IMPORTS LLC    '
+ 'TAKARA SAKE USA INC        ' 'SEA BREEZE CELLARS LLC     '
+ 'STARK BREWING COMPANY      ' 'TY KU LLC                  ' 'PSP WINES '
+ 'TAMWORTH DISTILLING        ' 'ZORVINO VINEYARDS          '
+ 'SOUTHERN GLAZERS W&S OF NE ' 'HOOD RIVER DISTILLERS, Inc.'
+ 'CRUSH WINES                ' 'POVERTY LANE ORCHARDS      '
+ 'DJINN SPIRITS LLC          ' 'MOONLIGHT MEADERY          '
+ 'TALL SHIP DISTILLERY LLC   ' 'FORTUNE WINE BROKERS LLC   '
+ 'BLACK COVE BEVERAGES       ' 'VINEXTRA INC               '
+ 'SURVILLE ENTERPRISES CORP  ' 'JEWELL TOWNE VINEYARDS     '
+ 'SWEETWATER FARM         ' 'MARTIGNETTI COMPANIES '
+ 'ALTAMAR BRANDS LLC         ' 'CANDIA VINEYARDS           '
+ 'INCREDIBREW INC            ' 'ALISA CARR BEVERAGES           '
+ 'STELLAR IMPORTING CO LLC   ' 'FULCHINO VINEYARD INC      '
+ 'IRA GOLDMAN AND WILLIAMS, LLP          ' 'Circa Wines                '
+ 'VINEDREA WINES LLC         ' 'BLACK PRINCE DISTILLERY INC'
+ 'VINEYARD BRANDS LLC        ' 'THE IMPORTED GRAPE LLC     '
+ 'WALPOLE MTN VIEW WINERY    ' 'GILMANTON WINERY & VINEYARD'
+ 'HAUNTING WHISPER VYDS      ' 'STAR INDUSTRIES INC.       '
+ 'LOYAL DOG WINERY           ' 'R.P.IMPORTS INC            '
+ 'THE PIERPONT GROUP LLC     ' 'APPOLO VINEYARDS LLC       '
+ 'BLACK ROCK SPIRITS LLC     ' 'CENTEUR IMPORTS LLC        '
+ 'HIGHLAND WINE MERCHANTS LLC' 'AMERICAN SPIRITS EXCHANGE  '
+ 'UNCORKED       ' 'BRONCO WINE COMPANY        '
+ 'MILTONS DISTRIBUTING CO    ' 'TRUETT HURST               '
+ 'LAUREATE IMPORTS CO        ' 'FANTASY FINE WINES CORP    '
+ 'AAPER ALCOHOL & CHEMICAL CO' 'SILVER MOUNTAIN CIDERS     '
+ 'CAPSTONE INTERNATIONAL     ' 'FLAVOR ESSENCE INC         ']
+2025-11-04 21:35:24,108 - INFO - time taken for Connecting Database : 0:00:00.000040 minutes
+2025-11-04 21:35:24,108 - INFO - Database is Connected Sucessfully
+2025-11-04 21:35:24,317 - INFO - vendornumber               int64
+vendorname                object
+brand                      int64
+description               object
+purchaseprice            float64
+actualprice              float64
+volume                    object
+totalpurchasequantity      int64
+totalpurchasedollars     float64
+totalsalesquantity       float64
+totalsalesdollars        float64
+totalsalesprice          float64
+totalexcisetax           float64
+freightcost              float64
+dtype: object
+2025-11-04 21:35:24,441 - INFO - vendornumber               0
+vendorname                 0
+brand                      0
+description                0
+purchaseprice              0
+actualprice                0
+volume                     0
+totalpurchasequantity      0
+totalpurchasedollars       0
+totalsalesquantity       178
+totalsalesdollars        178
+totalsalesprice          178
+totalexcisetax           178
+freightcost                0
+dtype: int64
+2025-11-04 21:35:24,480 - INFO - ['BROWN-FORMAN CORP          ' 'MARTIGNETTI COMPANIES'
+ 'PERNOD RICARD USA          ' 'DIAGEO NORTH AMERICA INC   '
+ 'BACARDI USA INC            ' 'JIM BEAM BRANDS COMPANY    '
+ 'MAJESTIC FINE WINES        ' 'ULTRA BEVERAGE COMPANY LLP '
+ 'STOLI GROUP,(USA) LLC      ' 'PROXIMO SPIRITS INC.       '
+ 'MOET HENNESSY USA INC      ' 'CAMPARI AMERICA            '
+ 'SAZERAC CO INC             ' 'CONSTELLATION BRANDS INC   '
+ 'M S WALKER INC             ' 'SAZERAC NORTH AMERICA INC. '
+ 'PALM BAY INTERNATIONAL INC ' 'REMY COINTREAU USA INC     '
+ 'SIDNEY FRANK IMPORTING CO  ' 'E & J GALLO WINERY         '
+ 'WILLIAM GRANT & SONS INC   ' 'HEAVEN HILL DISTILLERIES   '
+ 'DISARONNO INTERNATIONAL LLC' 'EDRINGTON AMERICAS         '
+ 'CASTLE BRANDS CORP.        ' 'SOUTHERN WINE & SPIRITS NE '
+ 'STE MICHELLE WINE ESTATES  ' 'TRINCHERO FAMILY ESTATES   '
+ 'MHW LTD                    ' 'WINE GROUP INC             '
+ 'PERFECTA WINES             ' 'LUXCO INC                  '
+ 'TREASURY WINE ESTATES      ' 'DIAGEO CHATEAU ESTATE WINES'
+ 'SHAW ROSS INT L IMP LTD    ' 'PINE STATE TRADING CO      '
+ 'PHILLIPS PRODUCTS CO.      ' 'CALEDONIA SPIRITS INC      '
+ 'STATE WINE & SPIRITS   ' 'KOBRAND CORPORATION        '
+ 'BANFI PRODUCTS CORP        ' 'VINEYARD BRANDS INC        '
+ 'DELICATO VINEYARDS INC     ' 'FABRIZIA SPIRITS LLC       '
+ 'DUGGANS DISTILLED PRODUCTS ' 'Serralles Usa LLC          '
+ 'SEA HAGG DISTILLERY LLC    ' 'OLE SMOKY DISTILLERY LLC   '
+ 'VRANKEN AMERICA            ' 'KLIN SPIRITS LLC           '
+ 'LAIRD & CO                 ' 'ADAMBA IMPORTS INTL INC    '
+ 'LATITUDE BEVERAGE COMPANY  ' 'FREDERICK WILDMAN & SONS   '
+ 'MCCORMICK DISTILLING CO    ' 'CHARLES JACQUIN ET CIE INC '
+ 'WESTERN SPIRITS BEVERAGE CO' 'MARSALLE COMPANY           '
+ 'AMERICAN VINTAGE BEVERAGE  ' 'MANGO BOTTLING INC         '
+ 'SWEET BABY VINEYARD        ' 'NICHE W & S                '
+ 'LABELLE VYDS AND WINERY    ' 'FLAG HILL WINERY & VINEYARD'
+ 'SMOKY QUARTZ DISTILLERY LLC' 'PREMIUM PORT WINES, INC.   '
+ 'Russian Standard Vodka     ' 'Dunn Wine Brokers          '
+ 'WEIN BAUER INC             ' 'BULLY BOY DISTILLERS       '
+ 'ATLANTIC IMPORTING COMPANY ' 'PREMIER DISTRIBUTORS       '
+ 'VINILANDIA USA             ' 'PARK STREET IMPORTS LLC    '
+ 'TAKARA SAKE USA INC        ' 'SEA BREEZE CELLARS LLC     '
+ 'STARK BREWING COMPANY      ' 'TY KU LLC                  ' 'PSP WINES '
+ 'TAMWORTH DISTILLING        ' 'ZORVINO VINEYARDS          '
+ 'SOUTHERN GLAZERS W&S OF NE ' 'HOOD RIVER DISTILLERS, Inc.'
+ 'CRUSH WINES                ' 'POVERTY LANE ORCHARDS      '
+ 'DJINN SPIRITS LLC          ' 'MOONLIGHT MEADERY          '
+ 'TALL SHIP DISTILLERY LLC   ' 'FORTUNE WINE BROKERS LLC   '
+ 'BLACK COVE BEVERAGES       ' 'VINEXTRA INC               '
+ 'SURVILLE ENTERPRISES CORP  ' 'JEWELL TOWNE VINEYARDS     '
+ 'SWEETWATER FARM         ' 'MARTIGNETTI COMPANIES '
+ 'ALTAMAR BRANDS LLC         ' 'CANDIA VINEYARDS           '
+ 'INCREDIBREW INC            ' 'ALISA CARR BEVERAGES           '
+ 'STELLAR IMPORTING CO LLC   ' 'FULCHINO VINEYARD INC      '
+ 'IRA GOLDMAN AND WILLIAMS, LLP          ' 'Circa Wines                '
+ 'VINEDREA WINES LLC         ' 'BLACK PRINCE DISTILLERY INC'
+ 'VINEYARD BRANDS LLC        ' 'THE IMPORTED GRAPE LLC     '
+ 'WALPOLE MTN VIEW WINERY    ' 'GILMANTON WINERY & VINEYARD'
+ 'HAUNTING WHISPER VYDS      ' 'STAR INDUSTRIES INC.       '
+ 'LOYAL DOG WINERY           ' 'R.P.IMPORTS INC            '
+ 'THE PIERPONT GROUP LLC     ' 'APPOLO VINEYARDS LLC       '
+ 'BLACK ROCK SPIRITS LLC     ' 'CENTEUR IMPORTS LLC        '
+ 'HIGHLAND WINE MERCHANTS LLC' 'AMERICAN SPIRITS EXCHANGE  '
+ 'UNCORKED       ' 'BRONCO WINE COMPANY        '
+ 'MILTONS DISTRIBUTING CO    ' 'TRUETT HURST               '
+ 'LAUREATE IMPORTS CO        ' 'FANTASY FINE WINES CORP    '
+ 'AAPER ALCOHOL & CHEMICAL CO' 'SILVER MOUNTAIN CIDERS     '
+ 'CAPSTONE INTERNATIONAL     ' 'FLAVOR ESSENCE INC         ']
+2025-11-04 21:37:03,978 - INFO - time taken for Connecting Database : 0:00:00.000770 minutes
+2025-11-04 21:37:03,978 - INFO - Database is Connected Sucessfully
+2025-11-04 21:39:50,040 - INFO - time taken for Connecting Database : 0:00:00.000060 minutes
+2025-11-04 21:39:50,041 - INFO - Database is Connected Sucessfully
+2025-11-04 21:39:50,491 - INFO - vendornumber               int64
+vendorname                object
+brand                      int64
+description               object
+purchaseprice            float64
+actualprice              float64
+volume                    object
+totalpurchasequantity      int64
+totalpurchasedollars     float64
+totalsalesquantity       float64
+totalsalesdollars        float64
+totalsalesprice          float64
+totalexcisetax           float64
+freightcost              float64
+dtype: object
+2025-11-04 21:39:50,582 - INFO - vendornumber               0
+vendorname                 0
+brand                      0
+description                0
+purchaseprice              0
+actualprice                0
+volume                     0
+totalpurchasequantity      0
+totalpurchasedollars       0
+totalsalesquantity       356
+totalsalesdollars        356
+totalsalesprice          356
+totalexcisetax           356
+freightcost                0
+dtype: int64
