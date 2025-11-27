@@ -63,3 +63,8 @@ correlation between numerical column:
 
 ## How much of total procurement is dependent on the top vendors?
 ![alt text](image-4.png)
+
+## Is there a significant difference in profit margins between top-performing and low-performing vendors?
+![alt text](image-5.png)
+### Conclusion of Hypothesis Testing 
+: There is a significant difference in profit Margins between top and low-performing vendors
